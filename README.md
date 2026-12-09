@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 ![](http://www.epa.gov/enviro/facts/img/facilityLogo.gif)
 ##  FRS GetFacilities REST API - Code Samples
 ![](http://upload.wikimedia.org/wikipedia/commons/f/ff/Air_.pollution_1.jpg)
